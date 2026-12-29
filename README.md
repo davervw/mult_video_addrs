@@ -13,6 +13,7 @@ Notes:
 * Custom character graphics require 4K memory for both upper/graphics and lower/upper characters sets.  The offset can be +2K to specify display of the lower/upper character set.
 * Bitmap graphics requires 8000 bytes, and is highly recommended not to overlap low memory (0-3FF) or character ROM unless you are using a raster split screen technique which avoids display of that memory you cannot directly control
 * The user is responsible for initializing custom character graphics and managing the bitmapped screen, sometimes requiring CPU banking if using RAM at addresses normally mapped to ROM or I/O
+* If video text is moved in memory, it can allow BASIC to be resided
 
 ![detail screenshot](detail_screenshot.png)
 ![edit screenshot](edit_screenshot.png)
