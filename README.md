@@ -17,3 +17,18 @@ Notes:
 
 ![detail screenshot](detail_screenshot.png)
 ![edit screenshot](edit_screenshot.png)
+
+And I used this program to help plan out and gather the necessary settings for a split screen raster display using VIC-II bank 2: text @ 8C00, hires/characters @ A000/A800, with multiple variations
+
+![demo screenshot](demo_screenshot.png)
+
+dd00|d011|d016|d018|raster|description
+----|----|----|----|------|-----------
+ 01 | 1B | 08 | 34 | 32   | example text upper/graphics @ ROM D000
+ 01 | 5B | 08 | 36 | 52   | extended color text lowercase @ ROM D800
+ 01 | 1B | 08 | 38 | 72   | custom character set @ A000
+ 01 | 1B | 18 | 3A | 92   | multicolor text, another custom character set @ A800
+ 01 | 3B | 18 | 38 | B2   | multicolor bitmapped graphics
+ 01 | 3B | 08 | 38 | D2   | monochrome bitmapped graphics
+ 01 | 1B | 08 | 34 | F2   | title bar with vertical rainbow letters
+
