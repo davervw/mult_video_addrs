@@ -4,6 +4,8 @@ This utility shows the current settings, and allows the allocate video resources
 
 Multiple settings can be configured and navigated.  The last entry can be duplicated (added to) or deleted.  The intent of multiple settings is to provide these values to another program for split screen display via raster interrupts, so different vertical sections of the screen can be configured differently.  A typical example is primarily a bitmapped graphics screen followed by some lines of plain text.  Alternatives include mixing uppercase/graphics font with lowercase/uppercase font on the same screen.  Others use raster interrupts to display more than 8 sprites per screen.
 
+Also see [blog](https://techwithdave.davevw.com/2026/12/commodore-64-video-addresses-utility.html)
+
 Notes:
 
 * VIC-II resources in use must be contained within a single 16K bank as configured by the lower bits (inverted) in DD00
